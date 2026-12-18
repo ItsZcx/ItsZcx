@@ -25,7 +25,7 @@
          =. =+-*%#***#%+=-.   ..#+               . <b>Email</b>: .......................... joanpaumeridaruiz@gmail.com
          :. .. ::::::...      ..*-*%+:.-.
          ..  ..  .  .         -+.....=**=*+=++   — GitHub Stats ————————————————————————————————————————————————
-  .+-**#+:-                 =-.      .-=---::.   . <b>Views</b>: ...................... 2,946  . <b>Stars</b>: ............. 8
-#+- :=-: := . .          --=                     . <b>Repos</b>: ...... 26 {Contributed: 136}  . <b>Commits</b>: ....... 2,544
-....-   :%.. ..       =-=                        . <b>Lines of Code</b>: ......................... 675k (++986k --311k)<img src="https://komarev.com/ghpvc/?username=ItsZcx&style=pixel" width="1" height="1" alt=""></pre>
+  .+-**#+:-                 =-.      .-=---::.   . <b>Views</b>: ...................... 2,950  . <b>Stars</b>: ............. 8
+#+- :=-: := . .          --=                     . <b>Repos</b>: ...... 26 {Contributed: 136}  . <b>Commits</b>: ....... 2,628
+....-   :%.. ..       =-=                        . <b>Lines of Code</b>: ......................... 677k (++993k --316k)<img src="https://komarev.com/ghpvc/?username=ItsZcx&style=pixel" width="1" height="1" alt=""></pre>
 <!-- neofetch:end -->
